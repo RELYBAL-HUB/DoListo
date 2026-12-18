@@ -1,21 +1,18 @@
-MIT License
+﻿DoListo™ — End-User Binary License
+Copyright (c) 2026 RELYBAL. All rights reserved.
+DoListo™ is a proprietary digital product developed and published by RELYBAL (https://relybal.com).
 
-Copyright (c) 2026 RELYBAL HUB
+1. License Grant (Unmodified Official Binaries)
+RELYBAL grants you a personal, non-exclusive, non-transferable license to download, install, and use official, unmodified Android APK packages published directly by RELYBAL from https://relybal.com/products/dolisto/ or https://github.com/RELYBAL-HUB/DoListo/releases for personal or internal use.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+2. Restrictions
+The underlying source code, artwork, trademarks, and signing keys of DoListo™ are proprietary to RELYBAL and are not licensed under an open-source license. Unless explicitly permitted by mandatory law or written consent from RELYBAL, you may not:
+- Decompile, reverse-engineer, disassemble, or extract source code from distributed binaries;
+- Modify, repackage, re-sign, mirror as modified builds, or redistribute altered APK files;
+- Sell, sublicense, rent, or commercially distribute DoListo™ or its branding.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+3. Trademarks
+"RELYBAL", "DoListo", and associated product names and icons belong exclusively to RELYBAL.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+4. Disclaimer of Warranty & Liability
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. TO THE MAXIMUM EXTENT PERMITTED BY LAW, RELYBAL SHALL NOT BE LIABLE FOR ANY DIRECT OR INDIRECT DAMAGES ARISING FROM THE USE OR INABILITY TO USE THIS SOFTWARE.
