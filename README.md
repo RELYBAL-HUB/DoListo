@@ -5,12 +5,12 @@
 DoListo keeps tasks, deadlines, and preferences stored locally on your device without requiring an account or login.
 
 > Copyright (c) 2026 RELYBAL. All rights reserved. DoListo™ is a product of RELYBAL.
-> This repository hosts public documentation, release notes, SHA-256 verification checksums, and official signed Android APK binaries via [GitHub Releases](https://github.com/RELYBAL-HUB/DoListo/releases). Source code and signing keystores remain private.
+> This repository hosts public documentation, release notes, SHA-256 verification checksums, and official signed Android APK binaries via [GitHub Releases](https://github.com/RELYBAL-HUB/DoListo/tree/binaries/v1.1-build2). Source code and signing keystores remain private.
 
 ## Download
 
 - **Product Page & Verify:** https://relybal.com/products/dolisto/
-- **Direct Signed APK Download (`v1.1 Build 2`):** https://github.com/RELYBAL-HUB/DoListo/releases/download/v1.1-build2/DoListo_v1.1_Build2.apk
+- **Direct Signed APK Download (`v1.1 Build 2`):** https://relybal.com/downloads/dolisto-v1.1.apk
 - **All Releases:** https://github.com/RELYBAL-HUB/DoListo/releases
 
 ## Latest Release — `v1.1 (Build 2)`
